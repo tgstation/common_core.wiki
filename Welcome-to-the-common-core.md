@@ -6,7 +6,7 @@ This wiki is a repository of lore for the codebase, that can be referenced in pu
 This is not an exhaustive effort to catalog the universe of SS13 in great detail, as with Baystation. Rather, it is a collection of ideas and starting points for you to use IC with other players to generate interesting conversations and events. It is also not defined in the code and thus truly "canonical", as Goonstation has done. Unless someone separately decides to submit code referencing info from this project and the separate /tg/station code maintenance team approves it, this is all essentially a shared headcanon/collective fever dream.
 
 
-#The Setting
+# The Setting
 ## Basic Description
 
 The year is 2560. The universe is in flux, as giant megacorporations escalate from covert treachery and assassinations to outright skirmishing, government organizations desperately try to reign in and project power over said corporations as they expand to the farthest reaches of space, and fantastic and fascinating scientific advancements are constantly being made then destroyed. But by standing too far back and looking at the big picture, it's easy to miss out on the most compelling parts of life in the 26th century. These are the stories of the people, pets, silicons, and everything else in between who have become involved with Nanotrasen and their ventures.
