@@ -1,7 +1,7 @@
 > "Everywhere we go, Nanotrasen's already been!" 
 
 -A candid complaint from Laura Kripac, senior TerraGov intelligence officer, after learning Nanotrasen preempted TG on pulse weapon technology by ten years. The quote leaked to the press, and has been an unofficial motto among NT workers ever since. 
-
+***
 
 Nanotrasen is a very, very large and important company. A company so large, in fact, that at least half a century has passed since it became large enough to receive a charter from TerraGov to form its own expeditionary fleets and establish its own settlements outside the Sol system. While a large portion of their investments are tied up in Sol, they were notably the first private corporation to be granted such a charter and invest heavily in the distant reaches of space. At the time it was regarded as an incredibly risky gamble, and there was great speculation that all the money spent on exploring space and launching deep space missions would end up a waste that would sink the company, but the gambit has more than paid off and Nanotrasen's portfolio has soared since.
 
